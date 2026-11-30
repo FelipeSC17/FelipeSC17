@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<p align="center">Redes e Infraestrutura em hospital universitário · Desenvolvedor Full Stack · Montes Claros, MG</p>
+<p align="center">Estágio em Redes e Infraestrutura (hospital universitário) · Desenvolvedor Full Stack · Montes Claros, MG</p>
 
 ---
 
