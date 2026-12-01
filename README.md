@@ -23,36 +23,46 @@ problema, quebro em etapas, testo cada entrega e decido; a IA acelera a escrita 
 <tr>
 <td width="50%" valign="top">
 
-**[Oralis](https://github.com/FelipeSC17/oralis)** · TypeScript<br>
-Gestão para clínicas odontológicas com a Bia, uma assistente de IA (Gemini ou Claude)
-que conversa com pacientes e marca consultas na agenda em tempo real.
+**[Whabixx](https://github.com/FelipeSC17/whabixx)** · TypeScript<br>
+SaaS multiempresa de atendimento omnichannel — WhatsApp, Instagram, Messenger,
+Telegram, e-mail e SMS num só painel. Fastify, Vue 3/Quasar, PostgreSQL, Redis.
+<sub>75 telas · 24 módulos de API · 145 testes</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**ChatFlow** · Node.js · <sub>privado, cliente real</sub><br>
-Chatbot de WhatsApp para uma empresa de manutenção: coleta defeito, local e foto, gera
-protocolo, ordem de serviço em PDF, estoque e planilha automática no Google Sheets.
+**[Oralis](https://github.com/FelipeSC17/oralis)** · TypeScript<br>
+Gestão para clínicas odontológicas com a Bia, uma assistente de IA (Gemini, Claude
+ou OpenAI via tool calling) que conversa com pacientes e marca consultas sozinha.
+<sub>Next.js · Express · Prisma · Socket.IO · 41 testes</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**Whabixx** · TypeScript · <sub>em desenvolvimento</sub><br>
-Plataforma SaaS multiempresa de atendimento via WhatsApp: tickets, filas, equipes e
-tempo real, com dois motores de WhatsApp e testes automatizados.
+**ChatFlow** · Node.js · <sub>cliente real</sub><br>
+Chatbot de WhatsApp para uma empresa de manutenção: coleta defeito, local e foto,
+gera protocolo, ordem de serviço em PDF, estoque e Google Sheets automático.
+<sub>Next.js · PostgreSQL · Evolution API · 88 testes</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **Servidor próprio** · Oracle Cloud ARM<br>
-Linux administrado por SSH, sistemas em Docker Compose, proxy reverso e HTTPS com Caddy,
-backup diário automático e banco no Supabase.
+Linux administrado por SSH, sistemas em Docker Compose, proxy reverso e HTTPS com
+Caddy, backup diário automático e banco gerenciado no Supabase.
+<sub>Linux · Docker · Caddy · Supabase</sub>
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/testes%20automatizados-270%2B-brightgreen">
+  <img src="https://img.shields.io/badge/desenvolvimento-assistido%20por%20IA-8B5CF6">
+  <img src="https://img.shields.io/badge/Montes%20Claros-MG-1f6feb">
+</p>
 
 ### Stack
 
