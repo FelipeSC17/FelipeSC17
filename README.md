@@ -41,7 +41,7 @@ ou OpenAI via tool calling) que conversa com pacientes e marca consultas sozinha
 <tr>
 <td width="50%" valign="top">
 
-**ChatFlow** · Node.js · <sub>cliente real</sub><br>
+**[ChatFlow](https://github.com/FelipeSC17/chatflow)** · TypeScript · <sub>cliente real</sub><br>
 Chatbot de WhatsApp para uma empresa de manutenção: coleta defeito, local e foto,
 gera protocolo, ordem de serviço em PDF, estoque e Google Sheets automático.
 <sub>Next.js · PostgreSQL · Evolution API · 88 testes</sub>
