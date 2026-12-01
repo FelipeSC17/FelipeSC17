@@ -64,6 +64,15 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
   <img src="https://img.shields.io/badge/Montes%20Claros-MG-1f6feb">
 </p>
 
+### Atividade
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=FelipeSC17&theme=github-dark-blue&hide_border=true">
+    <img alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=FelipeSC17&theme=default&hide_border=true">
+  </picture>
+</p>
+
 ### Stack
 
 `TypeScript` · `Node.js` · `Next.js` · `React` · `Vue` · `Express` · `Fastify` · `Prisma`<br>
