@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1f6feb,100:8B5CF6&height=140&section=header&text=&fontSize=0" width="100%">
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
@@ -7,6 +11,18 @@
 </p>
 
 <p align="center">Estágio em Redes e Infraestrutura (hospital universitário) · Desenvolvedor Full Stack · Montes Claros, MG</p>
+
+<p align="center">
+  <a href="https://github.com/FelipeSC17">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Suporte+%26+Infraestrutura+de+TI+%F0%9F%9B%A0%EF%B8%8F;Redes%2C+Active+Directory%2C+Firewall+e+Proxy+%F0%9F%8C%90;Desenvolvedor+Full+Stack+%E2%80%A2+Node.js+%2B+React+%E2%9A%A1;Desenvolvimento+assistido+por+IA+%F0%9F%A4%96" alt="Typing SVG">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/felipe-soares-cavalcante-54830b358/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-2ea44f?style=for-the-badge&logo=handshake&logoColor=white">
+  <img src="https://komarev.com/ghpvc/?username=FelipeSC17&style=for-the-badge&color=8B5CF6&label=VISITAS">
+</p>
 
 ---
 
@@ -75,12 +91,36 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
 
 ### Stack
 
-`TypeScript` · `Node.js` · `Next.js` · `React` · `Vue` · `Express` · `Fastify` · `Prisma`<br>
-`PostgreSQL` · `Redis` · `Docker` · `Linux` · `Caddy` · `Supabase`<br>
-`Redes` · `Active Directory` · `Firewall` · `Proxy` · `SOUL MV`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,react,vue,express,prisma,postgres,redis,docker,linux,ubuntu,git,github,vscode&perline=8" alt="Stack">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Redes-0f172a?style=flat-square&logo=cisco&logoColor=white">
+  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square&logo=windows&logoColor=white">
+  <img src="https://img.shields.io/badge/Firewall%20%26%20Proxy-B91C1C?style=flat-square&logo=fortinet&logoColor=white">
+  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white">
+  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white">
+  <img src="https://img.shields.io/badge/SOUL%20MV-6B7280?style=flat-square">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
+</p>
+
+### Cobrinha das contribuições
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelipeSC17/FelipeSC17/output/github-snake-dark.svg">
+    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/FelipeSC17/FelipeSC17/output/github-snake.svg">
+  </picture>
+</p>
 
 ### Onde mais
 
 [LinkedIn](https://www.linkedin.com/in/felipe-soares-cavalcante-54830b358/)
 
 <sub>Sistemas de Informação na Unimontes e ADS na UNA. Aprendendo algo novo toda semana.</sub>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:1f6feb,100:0f172a&height=100&section=footer" width="100%">
+</p>
