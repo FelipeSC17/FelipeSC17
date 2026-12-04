@@ -30,6 +30,10 @@ De dia eu cuido de servidores, Active Directory, firewall, proxy e do sistema MV
 hospital — um lugar onde a rede não pode cair. No resto do tempo eu construo sistemas
 inteiros, do áudio do cliente explicando o problema até o servidor no ar com HTTPS e backup.
 
+No hospital, criei a **[Automação DRG](https://github.com/FelipeSC17/automacao-drg)**: um sistema em Python que
+substituiu um processo manual e hoje envia sozinho as altas hospitalares ao DRG Brasil, duas vezes por dia,
+direto do banco Oracle do MV até a confirmação no portal.
+
 Desenvolvo com IA como parceira de engenharia (Claude Code, agentes, MCP): eu defino o
 problema, quebro em etapas, testo cada entrega e decido; a IA acelera a escrita do código.
 
@@ -90,6 +94,16 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
   <img src="https://img.shields.io/badge/Montes%20Claros-MG-1f6feb">
 </p>
 
+### Competências
+
+| Área | O que eu faço |
+|---|---|
+| **Suporte e infraestrutura** | Help desk N1/N2, servidores Windows, Active Directory e DNS, firewall e proxy, redes cabeadas e sem fio, cabeamento estruturado, suporte ao sistema hospitalar SOUL MV |
+| **Automação e dados** | Python (pyodbc, openpyxl, Selenium, CustomTkinter, PyInstaller), consultas SQL no Oracle via ODBC, planilhas Excel geradas automaticamente, agendamento com reenvio automático, senhas cifradas com DPAPI |
+| **Desenvolvimento web** | TypeScript, Node.js (Express, Fastify), Next.js/React, Vue 3/Quasar, Prisma, PostgreSQL, Redis, Socket.IO, APIs REST, integrações com WhatsApp, testes automatizados |
+| **Servidores e nuvem** | Linux (Ubuntu) por SSH, Docker Compose, Caddy com HTTPS, backups automáticos, Oracle Cloud, Supabase |
+| **Forma de trabalho** | Levantar a necessidade com quem usa, dividir em etapas, testar cada entrega e documentar (LEIA-ME e tutorial para a equipe) |
+
 ### Atividade
 
 <p align="center">
@@ -115,6 +129,8 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
   <img src="https://img.shields.io/badge/SOUL%20MV-6B7280?style=flat-square">
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white">
   <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=flat-square&logo=oracle&logoColor=white">
+  <img src="https://img.shields.io/badge/Excel%20(openpyxl)-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
+  <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square&logo=windows&logoColor=white">
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
 </p>
 
