@@ -118,6 +118,13 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
 </p>
 
+### Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelipeSC17/FelipeSC17/output/github-snake-dark.svg">
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/FelipeSC17/FelipeSC17/output/github-snake.svg">
+</picture>
+
 ### Onde mais
 
 [LinkedIn](https://www.linkedin.com/in/felipe-soares-cavalcante-54830b358/)
