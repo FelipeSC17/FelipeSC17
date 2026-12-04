@@ -41,7 +41,7 @@ problema, quebro em etapas, testo cada entrega e decido; a IA acelera a escrita 
 
 **[Automação DRG](https://github.com/FelipeSC17/automacao-drg)** · Python · <sub>em produção no hospital</sub><br>
 Busca as altas no banco Oracle do sistema MV, aplica as regras do processo manual, monta a planilha oficial e envia
-sozinha ao portal DRG Brasil às 06h e 18h — com reenvio automático e sem duplicar pacientes.
+sozinha ao portal DRG Brasil em dois períodos de 12 h (06h–18h e 18h–06h) — com reenvio automático e sem duplicar pacientes.
 <sub>Python · pyodbc · openpyxl · Selenium · CustomTkinter · PyInstaller</sub>
 
 </td>
