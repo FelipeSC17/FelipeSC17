@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/FelipeSC17">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Suporte+%26+Infraestrutura+de+TI+%F0%9F%9B%A0%EF%B8%8F;Redes%2C+Active+Directory%2C+Firewall+e+Proxy+%F0%9F%8C%90;Desenvolvedor+Full+Stack+%E2%80%A2+Node.js+%2B+React+%E2%9A%A1;Automa%C3%A7%C3%A3o+hospitalar+com+Python+%F0%9F%8F%A5;Desenvolvimento+assistido+por+IA+%F0%9F%A4%96" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Suporte+%26+Infraestrutura+de+TI+%F0%9F%9B%A0%EF%B8%8F;Redes%2C+Active+Directory%2C+Firewall+e+Proxy+%F0%9F%8C%90;Desenvolvedor+Full+Stack+%E2%80%A2+Node.js+%2B+React+%E2%9A%A1;Automa%C3%A7%C3%A3o+hospitalar+com+Python+%F0%9F%8F%A5" alt="Typing SVG">
   </a>
 </p>
 
@@ -33,9 +33,6 @@ inteiros, do áudio do cliente explicando o problema até o servidor no ar com H
 No hospital, criei a **[Automação DRG](https://github.com/FelipeSC17/automacao-drg)**: um sistema em Python que
 substituiu um processo manual e hoje envia sozinho as altas hospitalares ao DRG Brasil, duas vezes por dia,
 direto do banco Oracle do MV até a confirmação no portal.
-
-Desenvolvo com IA como parceira de engenharia (Claude Code, agentes, MCP): eu defino o
-problema, quebro em etapas, testo cada entrega e decido; a IA acelera a escrita do código.
 
 ### Projetos
 
@@ -90,7 +87,6 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
 
 <p align="center">
   <img src="https://img.shields.io/badge/testes%20automatizados-270%2B-brightgreen">
-  <img src="https://img.shields.io/badge/desenvolvimento-assistido%20por%20IA-8B5CF6">
   <img src="https://img.shields.io/badge/Montes%20Claros-MG-1f6feb">
 </p>
 
@@ -131,7 +127,6 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
   <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=flat-square&logo=oracle&logoColor=white">
   <img src="https://img.shields.io/badge/Excel%20(openpyxl)-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
   <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square&logo=windows&logoColor=white">
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
 </p>
 
 ### Contribuições
