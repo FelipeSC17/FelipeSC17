@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/FelipeSC17">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Suporte+%26+Infraestrutura+de+TI+%F0%9F%9B%A0%EF%B8%8F;Redes%2C+Active+Directory%2C+Firewall+e+Proxy+%F0%9F%8C%90;Desenvolvedor+Full+Stack+%E2%80%A2+Node.js+%2B+React+%E2%9A%A1;Desenvolvimento+assistido+por+IA+%F0%9F%A4%96" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Suporte+%26+Infraestrutura+de+TI+%F0%9F%9B%A0%EF%B8%8F;Redes%2C+Active+Directory%2C+Firewall+e+Proxy+%F0%9F%8C%90;Desenvolvedor+Full+Stack+%E2%80%A2+Node.js+%2B+React+%E2%9A%A1;Automa%C3%A7%C3%A3o+hospitalar+com+Python+%F0%9F%8F%A5;Desenvolvimento+assistido+por+IA+%F0%9F%A4%96" alt="Typing SVG">
   </a>
 </p>
 
@@ -36,6 +36,16 @@ problema, quebro em etapas, testo cada entrega e decido; a IA acelera a escrita 
 ### Projetos
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+**[Automação DRG](https://github.com/FelipeSC17/automacao-drg)** · Python · <sub>em produção no hospital</sub><br>
+Busca as altas no banco Oracle do sistema MV, aplica as regras do processo manual, monta a planilha oficial e envia
+sozinha ao portal DRG Brasil às 06h e 18h — com reenvio automático e sem duplicar pacientes.
+<sub>Python · pyodbc · openpyxl · Selenium · CustomTkinter · PyInstaller</sub>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -92,7 +102,7 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
 ### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,react,vue,express,prisma,postgres,redis,docker,linux,ubuntu,git,github,vscode&perline=8" alt="Stack">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,nextjs,react,vue,express,prisma,postgres,redis,docker,linux,ubuntu,git,github,vscode&perline=8" alt="Stack">
 </p>
 
 <p align="center">
@@ -103,6 +113,8 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white">
   <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white">
   <img src="https://img.shields.io/badge/SOUL%20MV-6B7280?style=flat-square">
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white">
+  <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=flat-square&logo=oracle&logoColor=white">
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
 </p>
 
