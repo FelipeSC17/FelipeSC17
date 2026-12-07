@@ -10,11 +10,11 @@
   </picture>
 </p>
 
-<p align="center">Estágio em Redes e Infraestrutura (hospital universitário) · Desenvolvedor Full Stack · Montes Claros, MG</p>
+<p align="center">Desenvolvedor Full Stack · Automação e Integrações · Suporte e Infraestrutura de TI · Montes Claros, MG</p>
 
 <p align="center">
   <a href="https://github.com/FelipeSC17">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Suporte+%26+Infraestrutura+de+TI+%F0%9F%9B%A0%EF%B8%8F;Redes%2C+Active+Directory%2C+Firewall+e+Proxy+%F0%9F%8C%90;Desenvolvedor+Full+Stack+%E2%80%A2+Node.js+%2B+React+%E2%9A%A1;Automa%C3%A7%C3%A3o+hospitalar+com+Python+%F0%9F%8F%A5" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full+Stack+%E2%80%A2+Node.js+%2B+React+%E2%9A%A1;Automa%C3%A7%C3%A3o+com+Python+e+Oracle+%F0%9F%90%8D;APIs%2C+WhatsApp+e+integra%C3%A7%C3%B5es+%F0%9F%94%97;Suporte+e+Infraestrutura+de+TI+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG">
   </a>
 </p>
 
@@ -26,9 +26,12 @@
 
 ---
 
-De dia eu cuido de servidores, Active Directory, firewall, proxy e do sistema MV de um
-hospital — um lugar onde a rede não pode cair. No resto do tempo eu construo sistemas
-inteiros, do áudio do cliente explicando o problema até o servidor no ar com HTTPS e backup.
+Sou desenvolvedor full stack e construo sistemas inteiros: do áudio do cliente explicando o problema
+até o servidor no ar com HTTPS e backup. Trabalho com Node.js, TypeScript, React/Next.js, Vue, Python,
+PostgreSQL, Oracle e Docker, e faço automações e integrações (WhatsApp, planilhas, portais e APIs).
+
+Também atuo em redes e infraestrutura num hospital universitário — servidores, Active Directory,
+firewall, proxy e o sistema MV — um lugar onde a rede não pode cair.
 
 No hospital, criei a **[Automação DRG](https://github.com/FelipeSC17/automacao-drg)**: um sistema em Python que
 substituiu um processo manual e hoje envia sozinho as altas hospitalares ao DRG Brasil, duas vezes por dia,
