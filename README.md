@@ -97,7 +97,7 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
 
 | Área | O que eu faço |
 |---|---|
-| **Suporte e infraestrutura** | Help desk N1/N2, servidores Windows, Active Directory e DNS, firewall e proxy, redes cabeadas e sem fio, cabeamento estruturado, suporte ao sistema hospitalar SOUL MV |
+| **Suporte e infraestrutura** | Help desk N1/N2 com chamados e SLA no ServiceNow, Windows e macOS, Microsoft 365 e Google Workspace, certificados digitais, servidores Windows, Active Directory e DNS, firewall e proxy, redes cabeadas e sem fio, cabeamento estruturado, suporte ao sistema hospitalar SOUL MV |
 | **Automação e dados** | Python (pyodbc, openpyxl, Selenium, CustomTkinter, PyInstaller), consultas SQL no Oracle via ODBC, planilhas Excel geradas automaticamente, agendamento com reenvio automático, senhas cifradas com DPAPI |
 | **Desenvolvimento web** | TypeScript, Node.js (Express, Fastify), Next.js/React, Vue 3/Quasar, Prisma, PostgreSQL, Redis, Socket.IO, APIs REST, integrações com WhatsApp, testes automatizados |
 | **Servidores e nuvem** | Linux (Ubuntu) por SSH, Docker Compose, Caddy com HTTPS, backups automáticos, Oracle Cloud, Supabase |
