@@ -20,6 +20,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/felipe-soares-cavalcante-54830b358/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://felipesc17.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-felipesc17.github.io-111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-2ea44f?style=for-the-badge&logo=handshake&logoColor=white">
   <img src="https://komarev.com/ghpvc/?username=FelipeSC17&style=for-the-badge&color=8B5CF6&label=VISITAS">
 </p>
@@ -141,7 +142,7 @@ Caddy, backup diário automático e banco gerenciado no Supabase.
 
 ### Onde mais
 
-[LinkedIn](https://www.linkedin.com/in/felipe-soares-cavalcante-54830b358/)
+[Portfólio](https://felipesc17.github.io) · [LinkedIn](https://www.linkedin.com/in/felipe-soares-cavalcante-54830b358/)
 
 <sub>Sistemas de Informação na Unimontes e ADS na UNA. Aprendendo algo novo toda semana.</sub>
 
