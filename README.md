@@ -67,12 +67,16 @@ Chatbot de WhatsApp para uma empresa de manutenção: gera protocolo, ordem de s
 <a href="https://github.com/FelipeSC17/semaforo-lab"><img alt="Simulação do Semáforo Lab" src="https://raw.githubusercontent.com/FelipeSC17/FelipeSC17.github.io/main/img/semaforo.webp" width="100%"></a>
 
 **[Semáforo Lab](https://github.com/FelipeSC17/semaforo-lab)** · [abrir a simulação](https://felipesc17.github.io/semaforo-lab/semaforo_lab.html)<br>
-Semáforo industrial programado em Structured Text (IEC 61131-3), rodando no navegador.<br>
+Semáforo programado em Structured Text (IEC 61131-3), com a mesma lógica simulada no navegador.<br>
 <sub>CLP · Structured Text · JavaScript</sub>
 
 </td>
 </tr>
 </table>
+
+## Contribuição em código aberto
+
+**[WuzAPI](https://github.com/asternic/wuzapi/pull/448)** (API de WhatsApp em Go): a documentação ainda mostrava um endpoint desativado. Corrigi o guia, a especificação OpenAPI e a coleção Postman. PR aceito.
 
 ## O que eu faço
 
